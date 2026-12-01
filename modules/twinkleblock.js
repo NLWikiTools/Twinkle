@@ -897,6 +897,17 @@ Twinkle.block.blockPresetsInfo = {
 		reason: '[[WP:Vandalisme|Herhaald vandalisme]]',
 		summary: 'Je bent tijdelijk geblokkeerd wegens herhaald vandalisme'
 	},
+	'vandalisme tijdelijk account': {
+		autoblock: true,
+		expiry: '90 days',
+		forRegisteredOnly: true,
+		nocreate: true,
+		pageParam: true,
+		reasonParam: false,
+		templateName: 'permblok',
+		reason: 'Ingelogde [[WP:Vandalisme|vandaal]]',
+		summary: 'Je bent voor onbepaalde tijd geblokkeerd omdat je account alleen voor [[WP:Vandalisme|vandalisme]] werd gebruikt.'
+	},
 	'ingelogde vandaal': {
 		autoblock: true,
 		expiry: 'infinity',
@@ -906,7 +917,7 @@ Twinkle.block.blockPresetsInfo = {
 		reasonParam: false,
 		templateName: 'permblok',
 		reason: 'Ingelogde [[WP:Vandalisme|vandaal]]',
-		summary: 'Je bent voor onbepaalde tijd geblokkerd omdat je account alleen voor [[WP:Vandalisme|vandalisme]] werd gebruikt.'
+		summary: 'Je bent voor onbepaalde tijd geblokkeerd omdat je account alleen voor [[WP:Vandalisme|vandalisme]] werd gebruikt.'
 	},
 	'og': {
 		autoblock: false,
@@ -1033,6 +1044,7 @@ Twinkle.block.blockGroups = [
 		label: 'Veel voorkomende redenen',
 		list: [
 			{ label: 'Herhaald vandalisme', value: 'vandalisme' },
+			{ label: 'Vandalisme met tijdelijk account', value: 'vandalisme tijdelijk account'},
 			{ label: 'Ingelogde vandaal', value: 'ingelogde vandaal' },
 			{ label: 'Langdurig structureel vandalisme (LTA)', value: 'lta' },
 			{ label: 'Ongewenste gebruikersnaam', value: 'og' },
@@ -1349,7 +1361,7 @@ Twinkle.block.callback.evaluate = function twinkleblockCallbackEvaluate(e) {
 			return alert('Een IP-adres kan niet voor onbepaalde tijd geblokkeerd worden!');
 		} else if (Morebits.string.isInfinity(blockoptions.expiry) && Twinkle.block.isTemporary) {
 			blockoptions.expiry = '90 days';
-			templateoptions.expiry = '90 days';
+			templateoptions.expiry = '90 dagen'; // days => dagen in template
 			alert('Blokkadeduur voor tijdelijk account is automatisch aangepast van onbepaalde tijd naar 90 dagen.');
 		}
 		if (!blockoptions.reason) {
@@ -1565,6 +1577,7 @@ Twinkle.block.durationLabels = {
 	'2 weeks': '2 weken',
 	'1 month': '1 maand',
 	'3 months': '3 maanden',
+	'90 days': '90 dagen',
 	'6 months': '6 maanden',
 	'1 year': '1 jaar',
 	'2 years': '2 jaar',
