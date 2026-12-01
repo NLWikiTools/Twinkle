@@ -1577,6 +1577,7 @@ Twinkle.block.durationLabels = {
 	'2 weeks': '2 weken',
 	'1 month': '1 maand',
 	'3 months': '3 maanden',
+	'90 days': '90 dagen',
 	'6 months': '6 maanden',
 	'1 year': '1 jaar',
 	'2 years': '2 jaar',
