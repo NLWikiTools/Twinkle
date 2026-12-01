@@ -899,7 +899,7 @@ Twinkle.block.blockPresetsInfo = {
 	},
 	'vandalisme tijdelijk account': {
 		autoblock: true,
-		expiry: 'infinity',
+		expiry: '90 days',
 		forRegisteredOnly: true,
 		nocreate: true,
 		pageParam: true,
