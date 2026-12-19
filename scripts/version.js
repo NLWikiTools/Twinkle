@@ -30,7 +30,7 @@
  * where "MM.mm.pp" is the version number, like "4.2.11"
  */
 (function() {
-	const replace = require("replace-in-file");
+	const { replaceInFileSync } = require("replace-in-file");
 	const oldversion = require("../package.json").version.trim();
 	console.log("Old version", oldversion);
 	const [op, version] = process.argv.slice(2);
@@ -85,7 +85,7 @@
 		to: `"version": "${newVersion}"`
 	};
 	try {
-		const results = replace.sync(options);
+		const results = replaceInFileSync(options);
 		const changedResults = results.filter(result => result.hasChanged);
 		changedResults.forEach( result =>
 			console.log(`Updated version in ${result.file}`)
