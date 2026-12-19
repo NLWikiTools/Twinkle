@@ -88,7 +88,7 @@ form.quickform fieldset
 
 form.quickform legend
 {
-	var(--morebits-color-legend, #31628F);
+	color: var(--morebits-color-legend, #31628F);
 	font-weight: bold;
 }
 
@@ -141,7 +141,7 @@ form.quickform textarea
 
 form.quickform input:disabled + label
 {
-	var(--color-disabled, #72777d);
+	color: var(--color-disabled, #72777d);
 }
 
 form.quickform span.quickformDescription
