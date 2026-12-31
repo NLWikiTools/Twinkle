@@ -14,9 +14,9 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "eslint"
         update-types: ["version-update:semver-major"]
-      # Volg de jQuery-major die MediaWiki gebruikt (nu 3.7.1)
+      # Niet nieuwer dan de jQuery van MediaWiki (nu 3.7.1); ophogen als MediaWiki bijwerkt
       - dependency-name: "jquery"
-        update-types: ["version-update:semver-major"]
+        versions: [">=3.8.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
