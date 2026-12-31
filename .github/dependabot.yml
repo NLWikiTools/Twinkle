@@ -8,6 +8,10 @@ updates:
       npm-minor-patch:
         applies-to: version-updates
         update-types: ["minor", "patch"]
+      # Deze twee eisen elkaars major, dus altijd samen bijwerken
+      stylelint:
+        applies-to: version-updates
+        patterns: ["stylelint", "stylelint-config-standard"]
     ignore:
       # Babel 8 en ESLint 9+ pas bij een volledige migratie
       - dependency-name: "@babel/*"
