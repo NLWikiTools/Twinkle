@@ -58,7 +58,7 @@
 		"oojs": "^7.1.0",
 		"prompt-sync": "^4.2.0",
 		"replace-in-file": "^9.0.0",
-		"stylelint": "^14.16.1",
+		"stylelint": "^18.3.0",
 		"stylelint-config-standard": "^24.0.0",
 		"terser-webpack-plugin": "^5.3.14",
 		"uglify-js": "^3.19.3",
