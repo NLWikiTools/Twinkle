@@ -65,7 +65,6 @@
 		"uglifyjs-folder": "^3.3.0"
 	},
 	"dependencies": {
-		"minify": "^15.3.1",
 		"mwn": "^3.0.3",
 		"uglifyjs": "^2.4.11"
 	},
